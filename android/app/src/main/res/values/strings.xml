@@ -1,0 +1,5 @@
+<resources>
+    <string name="accessibility_service_label">WiFi KVM input bridge</string>
+    <string name="accessibility_service_description">WiFi KVM input bridge</string>
+    <string name="accessibility_service_summary">Controls taps, scrolling, and text from your desktop mouse and keyboard.</string>
+</resources>
